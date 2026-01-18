@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global City Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h1>Global City Dashboard</h1>
+        
+        <div class="cards-grid">
+            <!-- London -->
+            <div class="city-card" id="london-card">
+                <div class="card-header">
+                    <h2>London</h2>
+                    <span class="country">United Kingdom</span>
+                </div>
+                <div class="time-display" id="london-time">--:--</div>
+                <div class="date-display" id="london-date">Loading...</div>
+                
+                <div class="weather-info">
+                    <div class="weather-primary">
+                        <span class="temp" id="london-temp">--°C</span>
+                        <div class="weather-icon" id="london-icon"></div>
+                    </div>
+                    <div class="weather-desc" id="london-desc">Loading weather...</div>
+                </div>
+            </div>
+
+            <!-- Chennai -->
+            <div class="city-card" id="chennai-card">
+                <div class="card-header">
+                    <h2>Chennai</h2>
+                    <span class="country">India</span>
+                </div>
+                <div class="time-display" id="chennai-time">--:--</div>
+                <div class="date-display" id="chennai-date">Loading...</div>
+                
+                <div class="weather-info">
+                    <div class="weather-primary">
+                        <span class="temp" id="chennai-temp">--°C</span>
+                        <div class="weather-icon" id="chennai-icon"></div>
+                    </div>
+                    <div class="weather-desc" id="chennai-desc">Loading weather...</div>
+                </div>
+            </div>
+
+            <!-- Kochi -->
+            <div class="city-card" id="kochi-card">
+                <div class="card-header">
+                    <h2>Kochi</h2>
+                    <span class="country">India</span>
+                </div>
+                <div class="time-display" id="kochi-time">--:--</div>
+                <div class="date-display" id="kochi-date">Loading...</div>
+                
+                <div class="weather-info">
+                    <div class="weather-primary">
+                        <span class="temp" id="kochi-temp">--°C</span>
+                        <div class="weather-icon" id="kochi-icon"></div>
+                    </div>
+                    <div class="weather-desc" id="kochi-desc">Loading weather...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
